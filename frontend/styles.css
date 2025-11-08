@@ -1,0 +1,18 @@
+*{box-sizing:border-box;font-family:system-ui,Segoe UI,Roboto,Arial}
+body{margin:0;background:#0b1020;color:#e6ebff}
+.wrap{max-width:900px;margin:2rem auto;padding:1rem}
+h1{margin:0 0 1rem 0}
+.card{background:#121a33;border:1px solid #223055;padding:1rem;border-radius:12px;display:flex;gap:.5rem;align-items:center}
+.card input{flex:1;padding:.6rem;border-radius:8px;border:1px solid #334477;background:#0e1430;color:#e6ebff}
+.card button{padding:.6rem 1rem;border:0;border-radius:8px;background:#5468ff;color:white;cursor:pointer}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.col{background:#0f1630;border:1px solid #1f2b4a;border-radius:12px;padding:1rem}
+pre{white-space:pre-wrap;word-wrap:break-word;background:#0a0f24;padding:1rem;border-radius:8px;border:1px solid #1a2442}
+.save{display:flex;gap:.5rem;margin:.5rem 0}
+.save input{flex:1;padding:.5rem;border-radius:8px;border:1px solid #334477;background:#0e1430;color:#e6ebff}
+.save button{padding:.5rem .8rem;border:0;border-radius:8px;background:#25c2a0;color:#07131b;cursor:pointer}
+.footer{margin-top:1rem;display:flex;gap:1rem;align-items:center}
+.footer button{padding:.5rem 1rem;border:0;border-radius:8px;background:#7e8cff;color:#0a0f24;cursor:pointer}
+#status{opacity:.8}
+ul{list-style:none;padding-left:1rem}
+li{padding:.25rem 0;border-bottom:1px dotted #223055}
